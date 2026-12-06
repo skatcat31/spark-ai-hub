@@ -118,6 +118,7 @@ VLLM_PROFILES: dict[str, dict] = {
             "--speculative-draft-model-path", "/models/hf/models--RadixArk--Qwen4-35B-A3B-Dflash2/snapshots/cb9d9b21871526620506c9a6fb4d3f5ffff1bdc7",
             "--speculative-draft-kv-cache-dtype", "bf16",
             "--speculative-num-draft-tokens", "16",
+            "--trust-remote-code",
         ],
     },
 
